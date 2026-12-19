@@ -1,0 +1,17 @@
+{
+  "name": "GÉNIE QUIZ — Kangodia Germain",
+  "short_name": "GÉNIE QUIZ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fc",
+  "theme_color": "#102b59",
+  "description": "Jeu éducatif et quiz de connaissances.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
